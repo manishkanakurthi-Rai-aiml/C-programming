@@ -1,0 +1,140 @@
+📘 Switch Case in C — Complete Skill Notes
+1️⃣ What is switch case?
+
+switch is used when you want to choose one action from many fixed options.
+
+👉 Best when:
+
+Comparing one variable
+
+With fixed values (menu, choices, options)
+
+Real-life example:
+
+Press 1 → Balance
+Press 2 → Withdraw
+Press 3 → Exit
+
+2️⃣ Syntax
+switch (expression) {
+    case value1:
+        // code
+        break;
+
+    case value2:
+        // code
+        break;
+
+    default:
+        // code
+}
+
+3️⃣ Rules you MUST know (very important)
+
+expression must be int or char
+
+case values must be constant
+
+break stops execution
+
+Without break → fall-through happens
+
+default runs if no case matches
+
+4️⃣ Simple Example
+int day = 3;
+
+switch (day) {
+    case 1:
+        printf("Monday");
+        break;
+    case 2:
+        printf("Tuesday");
+        break;
+    case 3:
+        printf("Wednesday");
+        break;
+    default:
+        printf("Invalid day");
+}
+
+5️⃣ Why break is IMPORTANT
+switch (x) {
+    case 1:
+        printf("One");
+    case 2:
+        printf("Two");
+}
+
+
+If x = 1, output:
+
+OneTwo
+
+
+👉 This is called fall-through.
+
+6️⃣ When to use switch vs if-else
+Use switch when	Use if-else when
+Fixed choices	Range conditions
+Menu programs	Complex logic
+Char / int values	Float conditions
+7️⃣ char switch example
+char grade = 'A';
+
+switch (grade) {
+    case 'A':
+        printf("Excellent");
+        break;
+    case 'B':
+        printf("Good");
+        break;
+    default:
+        printf("Needs improvement");
+}
+
+8️⃣ Good coding practices (JOB SKILLS)
+
+Always use break
+
+Always add default
+
+Use switch only for simple options
+
+Avoid long switch blocks
+
+🧪 PRACTICE QUESTIONS (CODE IN VS CODE)
+
+Do them in order 👇
+
+🟢 Level 1 – Basics
+
+Print weekday using number (1–7)
+
+Simple calculator using switch
+
+Vowel or consonant using switch
+
+🟡 Level 2 – Menu-based (real-world)
+
+ATM menu (check balance, withdraw, deposit)
+
+Mobile recharge menu
+
+Restaurant order system
+
+🔵 Level 3 – Logic + thinking
+
+Grade system using switch
+
+Traffic signal system
+
+Unit converter (cm → m → km)
+
+🔴 Skill challenge (IMPORTANT)
+
+Same program using if-else and switch — compare clarity
+
+Remove break intentionally and observe output
+
+Combine switch with if inside case
