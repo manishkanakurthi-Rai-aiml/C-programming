@@ -7,6 +7,7 @@ int main(){
     scanf("%d",w);
     A = l*w;
     printf("%d area of rectangle");
+    printf("This is sai ");
     return 0;
     
 }
